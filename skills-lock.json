@@ -1,0 +1,166 @@
+{
+  "skills": {
+    "d3-visualization": {
+      "commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
+      "computedHash": "92e61261e75bb7fb2a9e54fd7fcff183ad9275ecc0b7dd45022841648ffdbeea",
+      "skillPath": "skills/d3-visualization/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "react-architecture": {
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "computedHash": "cddc10bb766083258a788164016471703d0f7ec91fca51c5dc94ef8e5e06475b",
+      "skillPath": "skills/react-architecture/SKILL.md",
+      "source": "phhien203/react-skills",
+      "sourceType": "github"
+    },
+    "react-components": {
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "computedHash": "8fcf22559d669724ab21e79de8601c3a612e269f3baec59edced4cd7e270102a",
+      "skillPath": "skills/react-components/SKILL.md",
+      "source": "phhien203/react-skills",
+      "sourceType": "github"
+    },
+    "react-conventions": {
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "computedHash": "bd87b0864268cbd3306b02e2273d3f52b63b3104327ce854f97ca68fb236dda4",
+      "skillPath": "skills/react-conventions/SKILL.md",
+      "source": "phhien203/react-skills",
+      "sourceType": "github"
+    },
+    "react-fullstack": {
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "computedHash": "f9f75464fb4c1bf6c57eb597b5562a2a3fa7a79e711bf969d9d8ef9bb5829d53",
+      "skillPath": "skills/react-fullstack/SKILL.md",
+      "source": "phhien203/react-skills",
+      "sourceType": "github"
+    },
+    "react-performance": {
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "computedHash": "b462b48a7feb56681869498d3242265f4e59123a4fc1d613bab0d9c8a9010a24",
+      "skillPath": "skills/react-performance/SKILL.md",
+      "source": "phhien203/react-skills",
+      "sourceType": "github"
+    },
+    "react-project-setup": {
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "computedHash": "b5a19d94da6549afa7c25eff7b9cd5090bd6a2a2a7ea423001c5d10542c0d0f3",
+      "skillPath": "skills/react-project-setup/SKILL.md",
+      "source": "phhien203/react-skills",
+      "sourceType": "github"
+    },
+    "react-state-data": {
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "computedHash": "808faa452095a6c36fb56309e740d514bf544f62bc84a94b41663ab5d11c89fe",
+      "skillPath": "skills/react-state-data/SKILL.md",
+      "source": "phhien203/react-skills",
+      "sourceType": "github"
+    },
+    "react-testing": {
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "computedHash": "8dc69e5d4aa40811a72ec97e3e8afcefe43eb2917a9f6b3eb78ae2805b76f3c2",
+      "skillPath": "skills/react-testing/SKILL.md",
+      "source": "phhien203/react-skills",
+      "sourceType": "github"
+    },
+    "tanstack-ai": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "0c8930b992047bb9ed7c364f91e8e517017369b5e318652d2e20fd70ef67cff8",
+      "skillPath": "plugins/tanstack-ai/skills/tanstack-ai/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-cli": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "a7d45000ad66035ba283dc6486e2aca62f0553f9fefd052043b14c034e6be024",
+      "skillPath": "plugins/tanstack-cli/skills/tanstack-cli/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-config": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "4647a2de0c6e9bfa93ff7721eb51cfd43ff926e4856e5ae6af5ebe43730681c4",
+      "skillPath": "plugins/tanstack-config/skills/tanstack-config/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-db": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "11e626e3adcb9a0278344d1367d7c9cef0ad26a110cbc3bb77da398afd6b5a15",
+      "skillPath": "plugins/tanstack-db/skills/tanstack-db/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-devtools": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "84ba7bbeed4ca18cd7180a34671d4074a9bd5e3884ed3e63d9a9e4e0ba458756",
+      "skillPath": "plugins/tanstack-devtools/skills/tanstack-devtools/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-form": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "430501f64ccd9122d446b9e4e411c143427bc5f0ce0f9d78a6eb8d2a056c3a6d",
+      "skillPath": "plugins/tanstack-form/skills/tanstack-form/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-pacer": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "a45e990e07b578537206429e70ebc24c8bcbda5c8ce2aa36549d2ddaf8b37b7e",
+      "skillPath": "plugins/tanstack-pacer/skills/tanstack-pacer/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-query": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "b27696896a18acff7cb9099d753effb74bdf4b4339881f941fea4cca56abb1fa",
+      "skillPath": "plugins/tanstack-query/skills/tanstack-query/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-ranger": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "8334006ed4fb96b1c53401d0256741895ce936ed9b6c045bd2cdb121f6c9295e",
+      "skillPath": "plugins/tanstack-ranger/skills/tanstack-ranger/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-router": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "0dc04f63713e7f4eb62add3aa2188abc5c5e2652b246e3e839197fa27a196dbb",
+      "skillPath": "plugins/tanstack-router/skills/tanstack-router/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-start": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "639fa82b4266c720b0b8927cac9d3d22248c354ad36fffdbdcf5675b9d94f32a",
+      "skillPath": "plugins/tanstack-start/skills/tanstack-start/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-store": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "7cd83f88dd14a8bb3964581efc00595c5456bc940e2aabe145e8fcf9a1ad6c04",
+      "skillPath": "plugins/tanstack-store/skills/tanstack-store/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-table": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "235873fdbb88facf6b7df204a71b822e575e72cf3ce2c0628a0405b0d0db2620",
+      "skillPath": "plugins/tanstack-table/skills/tanstack-table/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    },
+    "tanstack-virtual": {
+      "commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+      "computedHash": "e322b98ce04e6e5d206ef041b0b16078d26506c98f38ba565e553925c3da9bc5",
+      "skillPath": "plugins/tanstack-virtual/skills/tanstack-virtual/SKILL.md",
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

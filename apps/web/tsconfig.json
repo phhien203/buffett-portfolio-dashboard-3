@@ -1,10 +1,10 @@
 {
   "extends": "../../tsconfig.base.json",
   "compilerOptions": {
-    "types": ["vite-plus/client", "vite-plus/test/matchers"],
+    "types": ["node", "vite-plus/client", "vite-plus/test/matchers"],
     "paths": {
       "@/*": ["./src/*"]
     }
   },
-  "include": ["src", "e2e", "*.ts"]
+  "include": ["src", "e2e", "server", "*.ts"]
 }

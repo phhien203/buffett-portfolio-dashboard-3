@@ -1,7 +1,7 @@
 import { z } from 'zod'
 
 const Env = z.object({
-  VITE_API_URL: z.url(),
+  VITE_API_URL: z.union([z.literal('/api'), z.url()]).default('/api'),
   VITE_USE_MOCKS: z
     .enum(['true', 'false'])
     .default('false')

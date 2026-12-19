@@ -5,8 +5,25 @@ import react, { reactCompilerPreset } from '@vitejs/plugin-react'
 import { defineConfig } from 'vite-plus'
 import { playwright } from 'vite-plus/test/browser-playwright'
 
+import { holdingsApi } from './server/holdings'
+
 export default defineConfig({
   plugins: [
+    {
+      name: 'sec-holdings-api',
+      configureServer(server) {
+        server.middlewares.use(
+          '/api/holdings',
+          (req, res) => void holdingsApi(req, res),
+        )
+      },
+      configurePreviewServer(server) {
+        server.middlewares.use(
+          '/api/holdings',
+          (req, res) => void holdingsApi(req, res),
+        )
+      },
+    },
     // Must run before the React plugin so generated route files are transformed.
     tanstackRouter({ target: 'react', autoCodeSplitting: true }),
     react(),
